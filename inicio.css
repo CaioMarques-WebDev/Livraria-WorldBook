@@ -1,0 +1,65 @@
+.colunas {
+    width: 100%;
+    max-width: 80rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2.5rem;
+}
+
+.coluna {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+@media (min-width: 700px) {
+    .colunas {
+        flex-direction: row;
+        align-items: flex-start;
+        justify-content: center;
+        gap: 1.5rem;
+    }
+
+    .coluna {
+        flex: 1 1 0;
+        min-width: 0;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 22rem;
+        height: clamp(24rem, 62vh, 32rem);
+    }
+}
+
+@media (min-width: 992px) {
+    .card {
+        height: clamp(26rem, 68vh, 34rem);
+    }
+}
+
+.busca {
+    width: min(100%, 28rem);
+    margin: 0 auto 1.75rem;
+}
+
+.busca input {
+    width: 100%;
+    height: 2.75rem;
+    padding: 0 1.2rem;
+    border: 3px solid #000000;
+    border-radius: 2em;
+    background-color: #ffffff;
+    box-shadow: 2px 3px 4px rgba(0, 0, 0, 0.5);
+    color: #000000;
+    font: inherit;
+}
+
+.sem-resultados {
+    margin: 2rem 0;
+    text-align: center;
+    font-size: 1.1rem;
+}
